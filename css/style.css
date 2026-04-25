@@ -18,7 +18,7 @@ body {
 }
 
 .container {
-  width: 244px;
+  width: 329px;
   margin: auto;
 }
 
@@ -40,7 +40,9 @@ body {
   font-size: 16px;
 }
 .user {
+  width: 244px;
   height: 100px;
+  margin: auto;
   margin-top: -50px;
   text-align: center;
   background: #fff;
@@ -64,4 +66,56 @@ body {
   font-weight: 500;
   font-size: 11px;
   color: #737373;
+}
+
+.card {
+  background: url("../img/bg-bt.png") no-repeat center / cover;
+  border-radius: 13px;
+  margin-top: 13px;
+  margin-bottom: 13px;
+  padding-top: 44px;
+  padding-bottom: 38px;
+  margin-bottom: 190px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: auto;
+}
+
+.buttons .discr {
+  margin-top: 37px;
+  width: 174px;
+  background: #7fb31d;
+  margin-bottom: 38px;
+}
+
+.button {
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 41px;
+  min-width: 79px;
+  border-radius: 5px;
+  font-weight: 700;
+  font-size: 24px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.button.yt {
+  background: #f00;
+}
+
+.button.tg {
+  background: #24a1de;
+}
+
+.button.vk {
+  background: #4c75a3;
 }
